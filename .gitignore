@@ -1,0 +1,40 @@
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
+
+# Spec Kit / Gemini
+.gemini/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.venv
+build/
+dist/
+*.egg-info/
+
+# LLM / AI
+outputs/
+data/
+models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+.ipynb_checkpoints/
